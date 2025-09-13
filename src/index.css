@@ -1,0 +1,103 @@
+/* Cybersecurity Theme Entry Point */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap");
+@import "./styles/cyber.css";
+
+/* CSS Variables */
+:root {
+  --primary-color: #00ffff;
+  --secondary-color: #ff0080;
+  --accent-color: #00ff41;
+  --dark-bg: #0a0a0a;
+  --darker-bg: #000000;
+  --card-bg: #111111;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-accent: #00ffff;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      sans-serif;
+    background: var(--darker-bg);
+    color: var(--text-primary);
+    margin: 0;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .effect-julia {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .effect-julia img {
+    transition: transform 0.35s ease;
+  }
+
+  .effect-julia:hover img {
+    transform: scale(1.1);
+  }
+
+  .effect-julia figcaption {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+  }
+
+  .effect-julia:hover figcaption {
+    opacity: 1;
+  }
+
+  .navbar-button {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+
+  .menu_icon {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .icon-bar {
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 3px 0;
+    transition: 0.3s;
+  }
+
+  @media (max-width: 768px) {
+    .navbar-button {
+      display: block;
+    }
+  }
+}

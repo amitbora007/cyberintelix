@@ -1,0 +1,75 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient definitions -->
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff0080;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff41;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ffff;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Cyber grid pattern -->
+    <pattern id="cyberGrid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#00ffff" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background circle with grid pattern -->
+  <circle cx="100" cy="100" r="95" fill="url(#cyberGrid)" stroke="url(#primaryGradient)" stroke-width="2" opacity="0.1"/>
+  
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="url(#primaryGradient)" stroke-width="2" filter="url(#glow)"/>
+  
+  <!-- Shield shape (main logo element) -->
+  <path d="M 100 30 L 130 45 L 130 80 L 125 95 L 115 105 L 100 110 L 85 105 L 75 95 L 70 80 L 70 45 Z" 
+        fill="none" 
+        stroke="url(#primaryGradient)" 
+        stroke-width="3" 
+        filter="url(#glow)"/>
+  
+  <!-- Inner shield details -->
+  <path d="M 100 40 L 120 50 L 120 75 L 115 85 L 105 92 L 100 95 L 95 92 L 85 85 L 80 75 L 80 50 Z" 
+        fill="url(#accentGradient)" 
+        opacity="0.3"/>
+  
+  <!-- Cyber lock icon in center -->
+  <rect x="92" y="55" width="16" height="20" rx="2" fill="none" stroke="#00ffff" stroke-width="2"/>
+  <path d="M 95 55 L 95 50 Q 95 45 100 45 Q 105 45 105 50 L 105 55" 
+        fill="none" 
+        stroke="#00ffff" 
+        stroke-width="2"/>
+  <circle cx="100" cy="65" r="3" fill="#00ffff"/>
+  
+  <!-- Circuit lines -->
+  <path d="M 60 120 L 80 120 L 85 125 L 95 125" fill="none" stroke="#00ff41" stroke-width="2" opacity="0.7"/>
+  <path d="M 105 125 L 115 125 L 120 120 L 140 120" fill="none" stroke="#00ff41" stroke-width="2" opacity="0.7"/>
+  <path d="M 70 140 L 85 140 L 90 145 L 100 145" fill="none" stroke="#ff0080" stroke-width="2" opacity="0.7"/>
+  <path d="M 100 145 L 110 145 L 115 140 L 130 140" fill="none" stroke="#ff0080" stroke-width="2" opacity="0.7"/>
+  
+  <!-- Data nodes -->
+  <circle cx="60" cy="120" r="3" fill="#00ff41" filter="url(#glow)"/>
+  <circle cx="140" cy="120" r="3" fill="#00ff41" filter="url(#glow)"/>
+  <circle cx="70" cy="140" r="3" fill="#ff0080" filter="url(#glow)"/>
+  <circle cx="130" cy="140" r="3" fill="#ff0080" filter="url(#glow)"/>
+  
+  <!-- Corner elements -->
+  <path d="M 40 40 L 50 40 L 50 50" fill="none" stroke="#00ffff" stroke-width="2"/>
+  <path d="M 160 40 L 150 40 L 150 50" fill="none" stroke="#00ffff" stroke-width="2"/>
+  <path d="M 40 160 L 50 160 L 50 150" fill="none" stroke="#00ffff" stroke-width="2"/>
+  <path d="M 160 160 L 150 160 L 150 150" fill="none" stroke="#00ffff" stroke-width="2"/>
+  
+  <!-- Company initials -->
+  <text x="100" y="180" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="bold" fill="url(#primaryGradient)">CI</text>
+</svg>

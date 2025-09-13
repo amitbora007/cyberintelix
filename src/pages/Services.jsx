@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import ResponsiveParallax from "../components/ResponsiveParallax";
 import {
@@ -351,7 +352,7 @@ const Services = () => {
                 <ul className="service-features-list">
                   {services[activeService].features.map((feature, index) => (
                     <li key={index} className="service-feature-item">
-                      <CheckCircle className="service-feature-icon w-5 h-5 text-accent-color" />
+                      <CheckCircle className="service-feature-icon w-5 h-5 text-accent-color" /> &nbsp;
                       <span className="text-text-secondary">{feature}</span>
                     </li>
                   ))}
@@ -542,13 +543,13 @@ const Services = () => {
               evolving threats.
             </p>
             <div className="responsive-flex responsive-flex-col gap-6 justify-center items-center">
-              <a
-                href="/contact"
+              <Link
+                to="/contact"
                 className="responsive-btn cyber-btn bg-text-primary text-dark-bg border-text-primary hover:bg-secondary-color duration-300 responsive-text-lg px-8 py-4"
               >
                 Get a Security Assessment
                 <ArrowRight className="ml-2 w-5 h-5 inline-block" />
-              </a>
+              </Link>
               <a
                 href="tel:+1-555-123-4567"
                 className="responsive-btn cyber-btn bg-text-primary text-dark-bg border-text-primary hover:bg-secondary-color duration-300 responsive-text-lg px-8 py-4"
